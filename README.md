@@ -29,9 +29,6 @@ Was ich suche: Ein Praktikum, in dem ich an realen Produktivsystemen mitarbeiten
 
 <img src="https://api.iconify.design/lucide/globe.svg?color=%2338bdf8" width="15" /> **Sprachen:** Deutsch (Muttersprache) &nbsp;•&nbsp; Dari (Muttersprache) &nbsp;•&nbsp; Englisch (Fließend) &nbsp;•&nbsp; Spanisch (Grundkenntnisse)
 
-> [!TIP]
-> Ich bin aktiv auf der Suche nach **Praktika und spannenden Praxisprojekten** in den Bereichen Systemintegration, Cloud-Architektur oder DevOps.
-
 ---
 
 ### <img src="https://api.iconify.design/lucide/cpu.svg?color=%2338bdf8" width="18" /> MEIN TECHSTACK
