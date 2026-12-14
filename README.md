@@ -27,7 +27,7 @@ Dabei greife ich gezielt Themen und Tools auf, die im IT-Alltag wirklich gefragt
 
 🌍 **Sprachen:** Deutsch (Muttersprache) &nbsp;•&nbsp; Dari (Muttersprache) &nbsp;•&nbsp; Englisch (Fließend) &nbsp;•&nbsp; Spanisch (Grundkenntnisse)
 
-> 💡 *Ich bin aktiv auf der Suche nach **Praktika, Werkstudentenstellen und spannenden Praxisprojekten** in den Bereichen Systemintegration, Cloud-Architektur oder DevOps.*
+> 💡 *Ich bin aktiv auf der Suche nach **Praktika und spannenden Praxisprojekten** in den Bereichen Systemintegration, Cloud-Architektur oder DevOps.*
 
 ---
 
