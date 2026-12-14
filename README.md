@@ -93,7 +93,7 @@ Ursprünglich als lokales PHP/MySQL-Projekt während der Umschulung entwickelt, 
   <img src="https://img.shields.io/badge/PHP-1E293B?style=flat-square&logo=php&logoColor=777BB4" alt="PHP" />
   <img src="https://img.shields.io/badge/MySQL-1E293B?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
   <img src="https://img.shields.io/badge/HTML5-1E293B?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1E293B?style=flat-square&logo=css&logoColor=1572B6" alt="CSS3" />
+  <img src="https://img.shields.io/badge/CSS3-1E293B?style=flat-square&logo=css3&logoColor=1572B6" alt="CSS3" />
 </p>
 
 <div align="center">
@@ -122,7 +122,7 @@ Entstanden aus dem Wunsch nach einer eigenen Alternative zu unseren abendlichen 
 </p>
 
 <div align="center">
-  <img src="202609181318 (1).gif" width="520" alt="Sabotage-Canvas" />
+  <img src="sabotage-canvas-demo.gif" width="520" alt="Sabotage-Canvas" />
 </div>
 
 <br>
@@ -179,13 +179,6 @@ Wenn ich nicht gerade an Systemen schraube oder code, passiert meistens das hier
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=MusawarQaderi&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </div>
-
-<br>
-
-<div align="center">
-  <p><em>Ich bin jederzeit offen für Gespräche über Praktika, Werkstudentenstellen und Möglichkeiten in den Bereichen <b>Systemintegration, Cloud & DevOps</b>.</em></p>
-  
-  <br>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,30,40&height=100&section=footer" width="100%" alt="Footer" />
   <br>
   <sub>© 2026 Musawar Qaderi • Entwickelt in Hamburg <img src="https://api.iconify.design/lucide/anchor.svg?color=%2338bdf8" width="12" /></sub>
