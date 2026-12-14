@@ -19,11 +19,13 @@
 
 ### <img src="https://api.iconify.design/lucide/user.svg?color=%2338bdf8" width="18" /> ÜBER MICH
 
-Hi! Ich mache aktuell eine Umschulung zum Fachinformatiker für Systemintegration in Hamburg (Abschluss: Januar 2028) und nutze dieses Profil, um meinen Lernweg und meine Projekte zu dokumentieren.
+Angehender Fachinformatiker für Systemintegration aus Hamburg (Abschluss: Januar 2028). Ich verbinde theoretische Grundlagen aus dem Informatikstudium mit praxisnaher System- und Netzwerkadministration.
 
-Nach meinen ersten Grundlagen aus dem Informatikstudium (theoretische Informatik, Rechnerarchitektur & Java) liegt mein Fokus jetzt voll auf praxisnaher System- und Netzwerkadministration. Ich stehe noch am Anfang meiner beruflichen Praxis – und genau das motiviert mich: Jedes neue Thema will ich von Grund auf verstehen und das Gelernte direkt in Umschulungs- oder eigenen Projekten anwenden.
+Wie ich lerne: Von Grund auf statt auswendig – jedes neue Thema setze ich direkt in eigenen Labs oder Umschulungsprojekten praktisch um.
 
-Dabei greife ich gezielt Themen und Tools auf, die im IT-Alltag wirklich gefragt sind – von Linux- und Netzwerkgrundlagen bis zu meinen ersten Schritten mit Docker, Cloud und Automatisierung. Mit genau diesem Anspruch starte ich in mein kommendes Praktikum: viel mitnehmen, sauber mitarbeiten und an realen Systemen dazulernen.
+Worauf ich mich fokussiere: Gefragte Infrastruktur-Themen wie Linux, Netzwerke, Docker, Cloud und Automatisierung.
+
+Was ich suche: Ein Praktikum, in dem ich an realen Produktivsystemen mitarbeiten, Verantwortung übernehmen und echten Mehrwert liefern kann.
 
 <img src="https://api.iconify.design/lucide/globe.svg?color=%2338bdf8" width="15" /> **Sprachen:** Deutsch (Muttersprache) &nbsp;•&nbsp; Dari (Muttersprache) &nbsp;•&nbsp; Englisch (Fließend) &nbsp;•&nbsp; Spanisch (Grundkenntnisse)
 
