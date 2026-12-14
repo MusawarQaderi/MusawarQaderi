@@ -179,6 +179,10 @@ Wenn ich nicht gerade an Systemen schraube oder code, passiert meistens das hier
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=MusawarQaderi&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
 </div>
+
+<br>
+
+<div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,30,40&height=100&section=footer" width="100%" alt="Footer" />
   <br>
   <sub>© 2026 Musawar Qaderi • Entwickelt in Hamburg <img src="https://api.iconify.design/lucide/anchor.svg?color=%2338bdf8" width="12" /></sub>
