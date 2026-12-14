@@ -36,19 +36,43 @@ Dabei greife ich gezielt Themen und Tools auf, die im IT-Alltag wirklich gefragt
 
 <div align="center">
 
-<p><b>Infrastruktur, Cloud & DevOps</b></p>
+<sub><i>Technologien und Tools aus Studium, Umschulung, Labs und eigenen Projekten:</i></sub>
+
+<p><b>Systeme, Netzwerke & Virtualisierung</b></p>
 <p>
-  <img src="https://skillicons.dev/icons?i=linux,bash,docker,terraform,git,githubactions,aws" alt="Infrastruktur, Cloud & DevOps" />
+  <img src="https://img.shields.io/badge/Linux-1E293B?style=for-the-badge&logo=linux&logoColor=FCC624" alt="Linux" />
+  <img src="https://img.shields.io/badge/FreeBSD-1E293B?style=for-the-badge&logo=freebsd&logoColor=AB2B28" alt="FreeBSD" />
+  <img src="https://img.shields.io/badge/Windows_Server-1E293B?style=for-the-badge&logo=windows11&logoColor=38bdf8" alt="Windows Server" />
+  <img src="https://img.shields.io/badge/Bash-1E293B?style=for-the-badge&logo=gnubash&logoColor=4EAA25" alt="Bash" />
+  <img src="https://img.shields.io/badge/Docker-1E293B?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
 </p>
 
-<p><b>Sprachen, Web & Datenbanken</b></p>
+<p><b>Automatisierung & Cloud-Labs</b></p>
 <p>
-  <img src="https://skillicons.dev/icons?i=java,py,php,js,html,css,mysql" alt="Sprachen, Web & Datenbanken" />
+  <img src="https://img.shields.io/badge/Git-1E293B?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-1E293B?style=for-the-badge&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Terraform-1E293B?style=for-the-badge&logo=terraform&logoColor=844FBA" alt="Terraform" />
+  <img src="https://img.shields.io/badge/AWS-1E293B?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900" alt="AWS" />
 </p>
 
-<p><b>IDE, Design & Engines</b></p>
+<p><b>Programmierung, Web & Datenbanken</b></p>
 <p>
-  <img src="https://skillicons.dev/icons?i=vscode,eclipse,unreal" alt="IDE, Design & Engines" />
+  <img src="https://img.shields.io/badge/Java-1E293B?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-1E293B?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/PHP-1E293B?style=for-the-badge&logo=php&logoColor=777BB4" alt="PHP" />
+  <img src="https://img.shields.io/badge/JavaScript-1E293B?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Node.js-1E293B?style=for-the-badge&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+  <img src="https://img.shields.io/badge/HTML5-1E293B?style=for-the-badge&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1E293B?style=for-the-badge&logo=css3&logoColor=1572B6" alt="CSS3" />
+  <img src="https://img.shields.io/badge/MySQL-1E293B?style=for-the-badge&logo=mysql&logoColor=4479A1" alt="MySQL" />
+</p>
+
+<p><b>IDEs & Freizeit</b></p>
+<p>
+  <img src="https://img.shields.io/badge/VS_Code-1E293B?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Eclipse-1E293B?style=for-the-badge&logo=eclipseide&logoColor=A855F7" alt="Eclipse" />
+  <img src="https://img.shields.io/badge/Unreal_Engine-1E293B?style=for-the-badge&logo=unrealengine&logoColor=white" alt="Unreal Engine" />
 </p>
 
 </div>
