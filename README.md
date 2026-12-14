@@ -17,11 +17,13 @@
 
 ---
 
-### 👨‍💻 SYSTEM_OVERVIEW // ÜBER_MICH
+### 👨‍💻 ÜBER MICH
 
-Als angehender **Fachinformatiker für Systemintegration** (voraussichtlicher Abschluss: **Januar 2028** in Hamburg) ist es mein Ziel, die Brücke zwischen robuster IT-Infrastruktur und moderner Softwareentwicklung zu schlagen. 
+Hi! Ich mache aktuell eine Umschulung zum Fachinformatiker für Systemintegration in Hamburg (Abschluss: Januar 2028) und nutze dieses Profil, um meinen Lernweg und meine Projekte zu dokumentieren.
 
-Mein analytisches Fundament habe ich durch ein Informatikstudium (Fokus auf theoretische Informatik, Rechnerarchitektur & Java) gelegt. Heute kombiniere ich dieses Wissen mit praxisnaher System- und Netzwerkadministration. Egal, ob ich Linux- und Netzwerklandschaften konfiguriere, Cloud-Deployments via CI/CD automatisiere oder Full-Stack-Anwendungen containerisiere – ich bin in meinem Element, wenn Hard- und Software nahtlos ineinandergreifen.
+Nach meinen ersten Grundlagen aus dem Informatikstudium (theoretische Informatik, Rechnerarchitektur & Java) liegt mein Fokus jetzt voll auf praxisnaher System- und Netzwerkadministration. Ich stehe noch am Anfang meiner beruflichen Praxis – und genau das motiviert mich: Jedes neue Thema will ich von Grund auf verstehen und das Gelernte direkt in Umschulungs- oder eigenen Projekten anwenden.
+
+Dabei greife ich gezielt Themen und Tools auf, die im IT-Alltag wirklich gefragt sind – von Linux- und Netzwerkgrundlagen bis zu meinen ersten Schritten mit Docker, Cloud und Automatisierung. Mit genau diesem Anspruch starte ich in mein kommendes Praktikum: viel mitnehmen, sauber mitarbeiten und an realen Systemen dazulernen.
 
 🌍 **Sprachen:** Deutsch (Muttersprache) &nbsp;•&nbsp; Dari (Muttersprache) &nbsp;•&nbsp; Englisch (Fließend) &nbsp;•&nbsp; Spanisch (Grundkenntnisse)
 
@@ -29,7 +31,7 @@ Mein analytisches Fundament habe ich durch ein Informatikstudium (Fokus auf theo
 
 ---
 
-### ⚙️ CORE_TECHNOLOGIES // MEIN_TECH_STACK
+### ⚙️ MEIN TECHSTACK
 
 <div align="center">
 
@@ -52,7 +54,7 @@ Mein analytisches Fundament habe ich durch ein Informatikstudium (Fokus auf theo
 
 ---
 
-### 🚀 FEATURED_PROJECTS // MEINE_PROJEKTE
+### 🚀 MEINE PROJEKTE
 
 <table border="0" width="100%">
 <tr>
@@ -127,7 +129,7 @@ Mein analytisches Fundament habe ich durch ein Informatikstudium (Fokus auf theo
 
 ---
 
-### 🎯 CURRENT_LEARNING_FOCUS // AKTUELLER_FOKUS
+### 🎯 AKTUELLER FOKUS
 
 <div align="center">
   <img src="https://img.shields.io/badge/🔵_IN_AUSBILDUNG-1E293B?style=for-the-badge&fontColor=white" alt="In Ausbildung" />
@@ -142,7 +144,7 @@ Mein analytisches Fundament habe ich durch ein Informatikstudium (Fokus auf theo
 
 ---
 
-### ⚡ BEYOND_THE_TERMINAL // ABSEITS_VOM_BILDSCHIRM
+### ⚡ ABSEITS VOM BILDSCHIRM
 
 Wenn ich nicht gerade an Systemen schraube oder code, passiert meistens das hier:
 
@@ -154,7 +156,7 @@ Wenn ich nicht gerade an Systemen schraube oder code, passiert meistens das hier
 
 ---
 
-### 📈 GITHUB_ANALYTICS
+### 📈 GITHUB ANALYTICS
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=MusawarQaderi&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
