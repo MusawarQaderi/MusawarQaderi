@@ -19,13 +19,11 @@
 
 ### <img src="https://api.iconify.design/lucide/user.svg?color=%2338bdf8" width="18" /> ÜBER MICH
 
-Angehender Fachinformatiker für Systemintegration aus Hamburg (Abschluss: Januar 2028). Ich verbinde theoretische Grundlagen aus dem Informatikstudium mit praxisnaher System- und Netzwerkadministration.
+Angehender **Fachinformatiker für Systemintegration** aus Hamburg (Abschluss: Januar 2028). Ich verbinde theoretische Grundlagen aus dem Informatikstudium mit praxisnaher System- und Netzwerkadministration.
 
-Wie ich lerne: Von Grund auf statt auswendig – jedes neue Thema setze ich direkt in eigenen Labs oder Umschulungsprojekten praktisch um.
-
-Worauf ich mich fokussiere: Gefragte Infrastruktur-Themen wie Linux, Netzwerke, Docker, Cloud und Automatisierung.
-
-Was ich suche: Ein Praktikum, in dem ich an realen Produktivsystemen mitarbeiten, Verantwortung übernehmen und echten Mehrwert liefern kann.
+- **Wie ich lerne:** Von Grund auf statt auswendig – jedes neue Thema setze ich direkt in eigenen Labs oder Umschulungsprojekten praktisch um.
+- **Worauf ich mich fokussiere:** Gefragte Infrastruktur-Themen wie Linux, Netzwerke, Docker, Cloud und Automatisierung.
+- **Was ich suche:** Ein **Praktikum**, in dem ich an realen Produktivsystemen mitarbeiten, Verantwortung übernehmen und echten Mehrwert liefern kann.
 
 <img src="https://api.iconify.design/lucide/globe.svg?color=%2338bdf8" width="15" /> **Sprachen:** Deutsch (Muttersprache) &nbsp;•&nbsp; Dari (Muttersprache) &nbsp;•&nbsp; Englisch (Fließend) &nbsp;•&nbsp; Spanisch (Grundkenntnisse)
 
@@ -80,76 +78,72 @@ Was ich suche: Ein Praktikum, in dem ich an realen Produktivsystemen mitarbeiten
 
 ### <img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%2338bdf8" width="18" /> MEINE PROJEKTE
 
-<table border="0" width="100%">
-<tr>
-<td width="55%" valign="top">
-  <a href="https://github.com/MusawarQaderi/footballhub">
-    <img src="https://img.shields.io/badge/FootballHub-1E293B?style=for-the-badge&logo=github&logoColor=38bdf8" alt="FootballHub Repo" />
-  </a>
-  <p><b>Rollenbasierte Web-App (Aktuell in DevOps-Migration)</b><br>
-  Ursprünglich als lokales PHP/MySQL-Projekt während der Umschulung entwickelt, überführe ich diese Anwendung derzeit in eine produktionsnahe Cloud-Architektur. Der Fokus liegt auf Multi-Container-Umgebungen (Docker) sowie automatisierten Build- und Deployment-Pipelines.</p>
-  
-  <p>
-    <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-    <img src="https://img.shields.io/badge/CI%2FCD_Pipelines-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
-    <img src="https://img.shields.io/badge/Cloud_Hosting-000000?style=flat-square&logo=linux&logoColor=white" />
-    <br>
-    <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
-    <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-    <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-    <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-  </p>
-</td>
-<td width="45%" align="center" valign="middle">
-  <img src="FootballHub-Demo.gif" width="350" alt="FootballHub-Demo" />
-</td>
-</tr>
-  
-<tr>
-<td width="55%" valign="middle">
-  <br>
-  <a href="https://github.com/MusawarQaderi/sabotage-canvas">
-    <img src="https://img.shields.io/badge/Sabotage_Canvas-1E293B?style=for-the-badge&logo=github&logoColor=38bdf8" alt="Sabotage Canvas Repo" />
-  </a>
-  <p><b>Echtzeit-Multiplayer-App (Fokus: Hosting & Deployment)</b><br>
-  Entstanden aus dem Wunsch nach einer eigenen Alternative zu unseren abendlichen Discord-Runden. Durch AI-Assisted Prototyping konnte ich die Applikationslogik zügig als Proof-of-Concept umsetzen und meinen Schwerpunkt voll auf die Systemintegration legen: Bereitstellung der Node.js-Laufzeitumgebung, Echtzeit-Synchronisation via WebSockets (Socket.io) und das Live-Deployment über Render.</p>
-  <p>
-    <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-    <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
-    <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white" />
-    <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=white" />
-    <br>
-    <img src="https://img.shields.io/badge/JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-    <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-    <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-  </p>
-  
-  <a href="https://sabotage-canvas.onrender.com"><img src="https://img.shields.io/badge/LIVE-DEMO-1E293B?style=flat-square&labelColor=22c55e" alt="Live Demo" /></a>
-  <br><br>
-</td>
-<td width="45%" align="center" valign="middle">
-  <img src="202609181318 (1).gif" width="350" alt="Sabotage-Canvas" />
-</td>
-</tr>
+#### FootballHub &nbsp;<sub>`Rollenbasierte Web-App • Aktuell in DevOps-Migration`</sub>
 
-<tr>
-<td width="55%" valign="middle">
-  <a href="https://github.com/MusawarQaderi/arcade-project">
-    <img src="https://img.shields.io/badge/Arcade_Project-1E293B?style=for-the-badge&logo=github&logoColor=38bdf8" alt="Arcade Project Repo" />
-  </a>
-  <p><b>Eingebettete Retro-Arcade-Konsole</b><br>
-  Entwickelt auf einem Raspberry Pi Pico 2W mit OLED-Display und Hardware-Joystick. Ein intensives Hands-on-Projekt zur direkten Ansteuerung von Mikrocontrollern und der Verzahnung von Hardware-Komponenten mit hardwarenahem Code.</p>
-  <p>
-    <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-    <img src="https://img.shields.io/badge/MicroPython-2B3A42?style=flat-square&logo=python&logoColor=white" />
-    <img src="https://img.shields.io/badge/Hardware-000000?style=flat-square&logo=raspberrypi&logoColor=white" />
-  </p>
-</td>
-<td width="45%" align="center" valign="middle">
-  <img src="arcade-ezgif.com-video-to-gif-converter.gif" width="350" alt="Arcade Console Gameplay" />
-</td>
-</tr>
-</table>
+Ursprünglich als lokales PHP/MySQL-Projekt während der Umschulung entwickelt, überführe ich diese Anwendung derzeit in eine produktionsnahe Cloud-Architektur. Der Fokus liegt auf Multi-Container-Umgebungen (Docker) sowie automatisierten Build- und Deployment-Pipelines.
+
+<p>
+  <a href="https://github.com/MusawarQaderi/footballhub"><img src="https://img.shields.io/badge/Repository-1E293B?style=for-the-badge&logo=github&logoColor=38bdf8" alt="FootballHub Repo" /></a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Docker-1E293B?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-1E293B?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/Linux_Hosting-1E293B?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux Hosting" />
+  <img src="https://img.shields.io/badge/PHP-1E293B?style=flat-square&logo=php&logoColor=777BB4" alt="PHP" />
+  <img src="https://img.shields.io/badge/MySQL-1E293B?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" />
+  <img src="https://img.shields.io/badge/HTML5-1E293B?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1E293B?style=flat-square&logo=css&logoColor=1572B6" alt="CSS3" />
+</p>
+
+<div align="center">
+  <img src="FootballHub-Demo.gif" width="520" alt="FootballHub-Demo" />
+</div>
+
+<br>
+
+#### Sabotage Canvas &nbsp;<sub>`Echtzeit-Multiplayer-App • Fokus: Hosting & Deployment`</sub>
+
+Entstanden aus dem Wunsch nach einer eigenen Alternative zu unseren abendlichen Discord-Runden. Durch AI-Assisted Prototyping konnte ich die Applikationslogik zügig als Proof-of-Concept umsetzen und meinen Schwerpunkt voll auf die Systemintegration legen: Bereitstellung der Node.js-Laufzeitumgebung, Echtzeit-Synchronisation via WebSockets (Socket.io) und das Live-Deployment über Render.
+
+<p>
+  <a href="https://github.com/MusawarQaderi/sabotage-canvas"><img src="https://img.shields.io/badge/Repository-1E293B?style=for-the-badge&logo=github&logoColor=38bdf8" alt="Sabotage Canvas Repo" /></a>
+  <a href="https://sabotage-canvas.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-1E293B?style=for-the-badge&logo=render&logoColor=22c55e" alt="Live Demo" /></a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Node.js-1E293B?style=flat-square&logo=nodedotjs&logoColor=339933" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Express.js-1E293B?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/Socket.io-1E293B?style=flat-square&logo=socketdotio&logoColor=white" alt="Socket.io" />
+  <img src="https://img.shields.io/badge/Render-1E293B?style=flat-square&logo=render&logoColor=46E3B7" alt="Render" />
+  <img src="https://img.shields.io/badge/JavaScript-1E293B?style=flat-square&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-1E293B?style=flat-square&logo=html5&logoColor=E34F26" alt="HTML5" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-1E293B?style=flat-square&logo=tailwindcss&logoColor=06B6D4" alt="Tailwind CSS" />
+</p>
+
+<div align="center">
+  <img src="202609181318 (1).gif" width="520" alt="Sabotage-Canvas" />
+</div>
+
+<br>
+
+#### Arcade Project &nbsp;<sub>`Eingebettete Retro-Arcade-Konsole • Hardware & MicroPython`</sub>
+
+Entwickelt auf einem Raspberry Pi Pico 2W mit OLED-Display und Hardware-Joystick. Ein intensives Hands-on-Projekt zur direkten Ansteuerung von Mikrocontrollern und der Verzahnung von Hardware-Komponenten mit hardwarenahem Code.
+
+<p>
+  <a href="https://github.com/MusawarQaderi/arcade-project"><img src="https://img.shields.io/badge/Repository-1E293B?style=for-the-badge&logo=github&logoColor=38bdf8" alt="Arcade Project Repo" /></a>
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/MicroPython-1E293B?style=flat-square&logo=python&logoColor=FFD43B" alt="MicroPython" />
+  <img src="https://img.shields.io/badge/Raspberry_Pi_Pico_2W-1E293B?style=flat-square&logo=raspberrypi&logoColor=C51A4A" alt="Raspberry Pi Pico 2W" />
+</p>
+
+<div align="center">
+  <img src="arcade-ezgif.com-video-to-gif-converter.gif" width="520" alt="Arcade Console Gameplay" />
+</div>
 
 ---
 
