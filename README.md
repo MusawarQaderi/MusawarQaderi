@@ -17,7 +17,7 @@
 
 ---
 
-### 👨‍💻 ÜBER MICH
+### <img src="https://api.iconify.design/lucide/user.svg?color=%2338bdf8" width="18" /> ÜBER MICH
 
 Hi! Ich mache aktuell eine Umschulung zum Fachinformatiker für Systemintegration in Hamburg (Abschluss: Januar 2028) und nutze dieses Profil, um meinen Lernweg und meine Projekte zu dokumentieren.
 
@@ -25,13 +25,14 @@ Nach meinen ersten Grundlagen aus dem Informatikstudium (theoretische Informatik
 
 Dabei greife ich gezielt Themen und Tools auf, die im IT-Alltag wirklich gefragt sind – von Linux- und Netzwerkgrundlagen bis zu meinen ersten Schritten mit Docker, Cloud und Automatisierung. Mit genau diesem Anspruch starte ich in mein kommendes Praktikum: viel mitnehmen, sauber mitarbeiten und an realen Systemen dazulernen.
 
-🌍 **Sprachen:** Deutsch (Muttersprache) &nbsp;•&nbsp; Dari (Muttersprache) &nbsp;•&nbsp; Englisch (Fließend) &nbsp;•&nbsp; Spanisch (Grundkenntnisse)
+<img src="https://api.iconify.design/lucide/globe.svg?color=%2338bdf8" width="15" /> **Sprachen:** Deutsch (Muttersprache) &nbsp;•&nbsp; Dari (Muttersprache) &nbsp;•&nbsp; Englisch (Fließend) &nbsp;•&nbsp; Spanisch (Grundkenntnisse)
 
-> 💡 *Ich bin aktiv auf der Suche nach **Praktika und spannenden Praxisprojekten** in den Bereichen Systemintegration, Cloud-Architektur oder DevOps.*
+> [!TIP]
+> Ich bin aktiv auf der Suche nach **Praktika und spannenden Praxisprojekten** in den Bereichen Systemintegration, Cloud-Architektur oder DevOps.
 
 ---
 
-### ⚙️ MEIN TECHSTACK
+### <img src="https://api.iconify.design/lucide/cpu.svg?color=%2338bdf8" width="18" /> MEIN TECHSTACK
 
 <div align="center">
 
@@ -54,13 +55,13 @@ Dabei greife ich gezielt Themen und Tools auf, die im IT-Alltag wirklich gefragt
 
 ---
 
-### 🚀 MEINE PROJEKTE
+### <img src="https://api.iconify.design/lucide/folder-git-2.svg?color=%2338bdf8" width="18" /> MEINE PROJEKTE
 
 <table border="0" width="100%">
 <tr>
 <td width="55%" valign="top">
   <a href="https://github.com/MusawarQaderi/footballhub">
-    <img src="https://img.shields.io/badge/⚽_FootballHub-1E293B?style=for-the-badge&logo=github&logoColor=38bdf8" alt="FootballHub Repo" />
+    <img src="https://img.shields.io/badge/FootballHub-1E293B?style=for-the-badge&logo=github&logoColor=38bdf8" alt="FootballHub Repo" />
   </a>
   <p><b>Rollenbasierte Web-App (Aktuell in DevOps-Migration)</b><br>
   Ursprünglich als lokales PHP/MySQL-Projekt während der Umschulung entwickelt, überführe ich diese Anwendung derzeit in eine produktionsnahe Cloud-Architektur. Der Fokus liegt auf Multi-Container-Umgebungen (Docker) sowie automatisierten Build- und Deployment-Pipelines.</p>
@@ -85,7 +86,7 @@ Dabei greife ich gezielt Themen und Tools auf, die im IT-Alltag wirklich gefragt
 <td width="55%" valign="middle">
   <br>
   <a href="https://github.com/MusawarQaderi/sabotage-canvas">
-    <img src="https://img.shields.io/badge/🎨_Sabotage_Canvas-1E293B?style=for-the-badge&logo=github&logoColor=38bdf8" alt="Sabotage Canvas Repo" />
+    <img src="https://img.shields.io/badge/Sabotage_Canvas-1E293B?style=for-the-badge&logo=github&logoColor=38bdf8" alt="Sabotage Canvas Repo" />
   </a>
   <p><b>Echtzeit-Multiplayer-App (Fokus: Hosting & Deployment)</b><br>
   Entstanden aus dem Wunsch nach einer eigenen Alternative zu unseren abendlichen Discord-Runden. Durch AI-Assisted Prototyping konnte ich die Applikationslogik zügig als Proof-of-Concept umsetzen und meinen Schwerpunkt voll auf die Systemintegration legen: Bereitstellung der Node.js-Laufzeitumgebung, Echtzeit-Synchronisation via WebSockets (Socket.io) und das Live-Deployment über Render.</p>
@@ -100,7 +101,7 @@ Dabei greife ich gezielt Themen und Tools auf, die im IT-Alltag wirklich gefragt
     <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
   </p>
   
-  <a href="https://sabotage-canvas.onrender.com"><img src="https://img.shields.io/badge/🟢_Live_Demo-1E293B?style=flat-square" alt="Live Demo" /></a>
+  <a href="https://sabotage-canvas.onrender.com"><img src="https://img.shields.io/badge/LIVE-DEMO-1E293B?style=flat-square&labelColor=22c55e" alt="Live Demo" /></a>
   <br><br>
 </td>
 <td width="45%" align="center" valign="middle">
@@ -111,7 +112,7 @@ Dabei greife ich gezielt Themen und Tools auf, die im IT-Alltag wirklich gefragt
 <tr>
 <td width="55%" valign="middle">
   <a href="https://github.com/MusawarQaderi/arcade-project">
-    <img src="https://img.shields.io/badge/🕹️_Arcade_Project-1E293B?style=for-the-badge&logo=github&logoColor=38bdf8" alt="Arcade Project Repo" />
+    <img src="https://img.shields.io/badge/Arcade_Project-1E293B?style=for-the-badge&logo=github&logoColor=38bdf8" alt="Arcade Project Repo" />
   </a>
   <p><b>Eingebettete Retro-Arcade-Konsole</b><br>
   Entwickelt auf einem Raspberry Pi Pico 2W mit OLED-Display und Hardware-Joystick. Ein intensives Hands-on-Projekt zur direkten Ansteuerung von Mikrocontrollern und der Verzahnung von Hardware-Komponenten mit hardwarenahem Code.</p>
@@ -129,34 +130,34 @@ Dabei greife ich gezielt Themen und Tools auf, die im IT-Alltag wirklich gefragt
 
 ---
 
-### 🎯 AKTUELLER FOKUS
+### <img src="https://api.iconify.design/lucide/target.svg?color=%2338bdf8" width="18" /> AKTUELLER FOKUS
 
 <div align="center">
-  <img src="https://img.shields.io/badge/🔵_IN_AUSBILDUNG-1E293B?style=for-the-badge&fontColor=white" alt="In Ausbildung" />
+  <img src="https://img.shields.io/badge/01-IN_AUSBILDUNG-1E293B?style=for-the-badge&labelColor=38bdf8" alt="In Ausbildung" />
   <p><b>Netzwerktechnik (TCP/IP, Routing, Subnetting) & Linux &nbsp;•&nbsp; IT-Security</b></p>
   
-  <img src="https://img.shields.io/badge/🟡_AKTIVE_PROJEKTE-1E293B?style=for-the-badge&fontColor=white" alt="Aktive Projekte" />
+  <img src="https://img.shields.io/badge/02-AKTIVE_PROJEKTE-1E293B?style=for-the-badge&labelColor=f59e0b" alt="Aktive Projekte" />
   <p><b>Cloud-Migration (FootballHub) &nbsp;•&nbsp; Containerisierung & Orchestrierung (Docker)</b></p>
 
-  <img src="https://img.shields.io/badge/⚪_VERTIEFUNG-1E293B?style=for-the-badge&fontColor=white" alt="Vertiefung" />
+  <img src="https://img.shields.io/badge/03-VERTIEFUNG-1E293B?style=for-the-badge&labelColor=64748b" alt="Vertiefung" />
   <p><b>Advanced Linux & Bash Scripting &nbsp;•&nbsp; Terminal-Automatisierung &nbsp;•&nbsp; Cloud Architecture (AWS)</b></p>
 </div>
 
 ---
 
-### ⚡ ABSEITS VOM BILDSCHIRM
+### <img src="https://api.iconify.design/lucide/terminal.svg?color=%2338bdf8" width="18" /> ABSEITS VOM BILDSCHIRM
 
 Wenn ich nicht gerade an Systemen schraube oder code, passiert meistens das hier:
 
-- 🎵 **FL Studio:** Beats produzieren – seit über 15 Jahren mein kreatives Ventil.
-- 🎹 **Klavier:** Spiele nach Gehör, seit ich 5 bin (damals inspiriert von *"Little Einsteins"* 🚀).
-- 🛠️ **Hardware:** Custom-PCs bauen und der typische Familien-IT-Notdienst sein.
-- 🎮 **Unreal Engine:** In der Freizeit eigene Spiele-Ideen zum Leben erwecken.
-- ⚽ **Fußball:** Auf dem Platz stehen, um nach dem vielen Sitzen den Kopf frei zu kriegen.
+- <img src="https://api.iconify.design/lucide/music.svg?color=%2338bdf8" width="14" /> **FL Studio:** Beats produzieren – seit über 15 Jahren mein kreatives Ventil.
+- <img src="https://api.iconify.design/lucide/headphones.svg?color=%2338bdf8" width="14" /> **Klavier:** Spiele nach Gehör, seit ich 5 bin (damals inspiriert von *"Little Einsteins"*).
+- <img src="https://api.iconify.design/lucide/wrench.svg?color=%2338bdf8" width="14" /> **Hardware:** Custom-PCs bauen und der typische Familien-IT-Notdienst sein.
+- <img src="https://api.iconify.design/lucide/gamepad-2.svg?color=%2338bdf8" width="14" /> **Unreal Engine:** In der Freizeit eigene Spiele-Ideen zum Leben erwecken.
+- <img src="https://api.iconify.design/lucide/trophy.svg?color=%2338bdf8" width="14" /> **Fußball:** Auf dem Platz stehen, um nach dem vielen Sitzen den Kopf frei zu kriegen.
 
 ---
 
-### 📈 GITHUB ANALYTICS
+### <img src="https://api.iconify.design/lucide/activity.svg?color=%2338bdf8" width="18" /> GITHUB ANALYTICS
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=MusawarQaderi&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub Streak" />
@@ -170,5 +171,5 @@ Wenn ich nicht gerade an Systemen schraube oder code, passiert meistens das hier
   <br>
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,30,40&height=100&section=footer" width="100%" alt="Footer" />
   <br>
-  <sub>© 2026 Musawar Qaderi • Entwickelt in Hamburg ⚓</sub>
+  <sub>© 2026 Musawar Qaderi • Entwickelt in Hamburg <img src="https://api.iconify.design/lucide/anchor.svg?color=%2338bdf8" width="12" /></sub>
 </div>
